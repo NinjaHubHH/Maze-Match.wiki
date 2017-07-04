@@ -5,15 +5,13 @@ Here are some explanations about the Source Code.
 * ButtonManager:
 Is for handeling the Buttons in the Start Menu (Canvas)
 
-* Enemy
+* Enemy:
 Is just for testing of the health of the player and UI Elements
 
-* InteractableObject
-Every Object can have the tag "InteractableObj"
-You can pick up this object and it will disappear. 
-The sprite of the Player (in this case) will change.
+* InteractableObject:
 
-* Player
+
+* Player: Contains Playsers Health, sprites and actions onTriggerEnter/Exit
 
 * Player2Movement
 Movement of the second Player which ist just for testing.
