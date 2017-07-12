@@ -1,2 +1,2 @@
 Local Player Viking:
-![]([Assets\My_Code\Sprites\Viking1.png])
+![](http://abload.de/image.php?img=viking1n1s81.png)
