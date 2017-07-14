@@ -11,10 +11,10 @@ Is just for testing of the health of the player and UI Elements
 * InteractableObject:
 
 
-* Player: Contains Playsers Health, sprites and actions onTriggerEnter/Exit
+* Player: Contains Players Health, sprites and actions onTriggerEnter/Exit
 
 * Player2Movement:
-Movement of the second Player which ist just for testing.
+WASD Movement of the second Player which ist just for testing.
 
 * PlayerMovement
 Movement of the main Character "Player"
