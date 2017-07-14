@@ -18,3 +18,6 @@ Movement of the second Player which ist just for testing.
 
 * PlayerMovement
 Movement of the main Character "Player"
+
+* SpawnWeapons:
+Includes an Array for the different Weapons and if necessary an Array for random spawning positions, for higher Levels. An public CenterPoint can be edited individualy in the Inspector. That's just for the first Level. The random chosen Weapons are spawned at this centerPoint at Levelstart. 
